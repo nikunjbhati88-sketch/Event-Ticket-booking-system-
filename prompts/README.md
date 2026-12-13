@@ -1,0 +1,1 @@
+Place exact, unedited exports of every AI conversation used for this assessment in this folder. Do not substitute summaries. Redact credentials and personal information only as permitted by the assessment instructions.

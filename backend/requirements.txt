@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pymongo
+pydantic[email]
+python-jose[cryptography]
+bcrypt==4.0.1
+python-dotenv
+pytest
+httpx
